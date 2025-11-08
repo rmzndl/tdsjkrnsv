@@ -1,0 +1,214 @@
+
+.badge {
+    border: 1px solid rgb(255, 255, 255, 0.12);
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 5px;						
+    color:rgba(255, 255, 255, 0.83);	
+   
+  }						
+  						
+  .badge-secondary {						
+    color:#fff;						
+  }						
+  						
+
+
+ .badge {
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    letter-spacing: -0.3px;
+    display: inline-block;
+}
+
+
+.badge-starter {
+    background: #89c47f;
+    color: #fff;
+}
+
+
+.badge-temp {
+    background: #7f8fa6;
+    color: #fff;
+}
+
+.badge-mid {
+    background: #55c7e9;
+    color: #fff;
+}
+
+
+.badge-high {
+    background: #5f27cd;
+    color: #fff;
+}
+
+
+.badge-high2 {
+    background: #e74c3c;
+    color: #fff;
+}
+
+
+.badge-top {
+   background: #b81f24;
+    color: #fff;
+}
+
+
+.badge-rotation {
+    
+  background: #f1c40f;
+    color: #111;
+}
+
+  
+  hr {
+    background:rgb(255,255,255,0.12);
+    height:1px;
+    border:0;
+  }
+
+   table.type {
+    color: #ffffff;
+    border-collapse: collapse;
+    vertical-align: middle;
+    text-align: left;
+    line-height: 1.0;
+
+}
+table.type thead th {
+    margin: 24px 0px 0px;
+    padding: 10px;
+    font-weight: bold;
+    vertical-align: middle;
+    color: #ccc;
+
+        background-color: rgba(0, 0, 0, 0.5);
+  
+}
+table.type tbody th {
+    width: 650px;
+    padding: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    vertical-align: middle;
+    border: 1px solid rgb(97, 97, 97);
+    font-size: 0.9rem;
+}
+table.type td {
+    width: 750px;
+    color: #eaeaea;
+   
+    vertical-align: middle;
+    border: 1px solid #393939;
+    margin: 0px;
+    padding: 9px 14px 10px;
+    text-align: center;
+    line-height: 1.29;
+  font-size:16px;
+}
+  
+  table.type td:nth-child(1) {
+    border-right: 0.2vh solid rgba(167, 155, 133, .2);
+
+       background: rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+  }
+  
+ 
+  
+  table th {
+    text-align:center;
+  }
+
+
+.img_class {
+  border-radius: 100%;
+  border: 0.4vh solid #ede0cb;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+  background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.img_class1 { background-image: url('https://imgfiles-cdn.plaync.com/file/LineageM/download/20220110210653-UL6CutX8yoiw0x1tH6i70-v4'); }
+.img_class2 { background-image: url('https://assets.playnccdn.com/gamedata/powerbook/lineage/77/83/9f62ab5902d56992d5e030e7.png'); }
+.img_class3 { background-image: url('https://imgfiles-cdn.plaync.com/file/LineageM/download/20220120164317-NquPkfpac5cqvpWu6Jqi0-v4'); }
+.img_class4 { background-image: url('https://assets.playnccdn.com/gamedata/powerbook/lineage/14/14/3914.png'); }
+.img_class5 { background-image: url('https://assets.playnccdn.com/gamedata/powerbook/lineage/77/77/6877.png'); }
+.img_class6 { background-image: url('https://assets.playnccdn.com/gamedata/powerbook/lineage/44/44/3644.png'); }
+.img_class7 { background-image: url('https://assets.playnccdn.com/gamedata/powerbook/lineage/56/56/8956.png'); }
+
+
+.inpage_title::before {
+   
+    filter: hue-rotate(45deg);
+}
+
+  
+#tab-button {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  gap: 20px;
+}
+
+#tab-button li {
+  flex: 0 0 auto;
+}
+
+#tab-button li a {
+  display: block;
+  padding: 0.5em;
+  font-size: 2.3vh;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+#tab-button li a:hover,
+#tab-button .is-active a {
+  color: #ede0cb;
+  transform: scale(1.05);
+}
+
+#tab-button li.gap-right {
+  margin-right: 80px;
+}
+
+.tab-button-outer {
+  display: none;
+  border: 1px solid #47381f;
+        background-color: rgba(0, 0, 0, 0.35);
+}
+
+@media screen and (min-width: 768px) {
+  .tab-button-outer {
+    position: relative;
+    z-index: 2;
+    display: block;
+    
+  }
+
+  .tab-select-outer {
+    display: none;
+  }
+
+  .tab-contents {
+    position: relative;
+    top: -1px;
+  }
+}
